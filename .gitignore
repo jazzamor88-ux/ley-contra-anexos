@@ -1,0 +1,24 @@
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# WordPress / PHP
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+vendor/
+composer.lock
+
+# Paquetes y builds ajenos al proyecto WordPress
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+*.zip
+*.tar
+*.tar.gz
